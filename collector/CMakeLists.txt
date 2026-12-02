@@ -1,4 +1,4 @@
-add_executable(host-fp src/main.c src/domain/status.c)
+add_executable(host-fp src/main.c src/domain/status.c src/application/collect_system.c)
 
 target_include_directories(host-fp PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
